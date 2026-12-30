@@ -1,0 +1,7 @@
+torch
+transformers<5
+pyvene
+accelerate
+huggingface_hub
+numpy
+tqdm
